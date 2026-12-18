@@ -1,0 +1,16 @@
+azureuser@LinuxUnivesp:~/Python$ python3 -V
+Python 3.12.3
+
+EXTENSÔES VSCODE : Python Extension Pack
+
+Tipos Buit-in são:
+Texto : str
+numerico: int, float, complex
+sequencia: list, tuple, range
+Mapa: dict
+Coleção: set, frozenset
+Booleano : Booleano
+Binario: bytes,bytearray, memoryview
+
+MODO INTERATIVO:
+pyhton -i nomearquivo.py
